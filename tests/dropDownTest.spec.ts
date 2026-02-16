@@ -1,0 +1,27 @@
+import { test,expect, Locator} from "@playwright/test";
+
+ test("Single Select Dropdown", async({page})=>{
+await page.goto("https://testautomationpractice.blogspot.com/"); 
+// await page.locator('#country').selectOption('India'); //visible text 
+// await page.locator('#country').selectOption({value:'uk' }); //by using value attribute
+// await page.locator('#country').selectOption({label:'India' }); //by using label
+// await page.locator('#country').selectOption({index:3}); //by using index
+
+//check number of options in the dropdown count
+const dropdownOptions: Locator=page.locator('#country>option');
+await expect(dropdownOptions).toHaveCount(10);
+
+//check an option present in the dropdown
+const optionsText:string[]=(await dropdownOptions.allTextContents()).map(text=>text.trim());
+console.log(optionsText);
+
+expect(optionsText).toContain('Japan');
+
+//printing options from the drop down in text format
+for(const option of optionsText){
+    console.log(option);
+}
+
+await page.waitForTimeout(3000);
+
+ });
