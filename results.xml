@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="14.296200999999998">
+<testsuite name="myTest.spec.ts" timestamp="2026-02-23T13:33:25.746Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.074" errors="0">
+<testcase name="Verify page title" classname="myTest.spec.ts" time="7.074">
+<system-out>
+<![CDATA[Title is: Test Login | Practice Test Automation
+
+[[ATTACHMENT|test-results\myTest-Verify-page-title-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
